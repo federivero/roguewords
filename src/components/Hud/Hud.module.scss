@@ -1,0 +1,34 @@
+.hud {
+  width: 100%;
+  height: 100%;
+  grid-row: 1;
+  grid-column: 1;
+  z-index: 3;
+
+  .topRow {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 3rem;
+  }
+
+  .heartsContainer {
+    display: flex;
+    flex-direction: row;
+    gap: 0.5rem;
+
+    .heart {
+      width: 1.2rem;
+      height: 1.2rem;
+      border-radius: 50%;
+      border: 0.1rem solid lightcoral;
+
+      &.full {
+        background-color: lightcoral;
+      }
+    }
+  }
+
+  .gameOverMessage {
+  }
+}

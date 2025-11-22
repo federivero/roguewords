@@ -1,0 +1,23 @@
+* {
+  user-select: none;
+}
+
+html{
+  font-size: 10px;
+  height: 100%;
+}
+
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  overflow: hidden;
+  height: 100%;
+  width: 100%;
+}
+
+
+.typo-body-16{
+  font-size: 1.6rem;
+}
